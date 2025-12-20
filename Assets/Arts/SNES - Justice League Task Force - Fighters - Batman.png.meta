@@ -1,0 +1,5098 @@
+fileFormatVersion: 2
+guid: c4fc98873c240f24e956e395d711961b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 734340154914764753
+    second: SNES - Justice League Task Force - Fighters - Batman_0
+  - first:
+      213: -7017360032547584574
+    second: SNES - Justice League Task Force - Fighters - Batman_1
+  - first:
+      213: 5492289768802352982
+    second: SNES - Justice League Task Force - Fighters - Batman_2
+  - first:
+      213: -6733505472483770080
+    second: SNES - Justice League Task Force - Fighters - Batman_3
+  - first:
+      213: -1088823138773483441
+    second: SNES - Justice League Task Force - Fighters - Batman_4
+  - first:
+      213: 8635616605469477968
+    second: SNES - Justice League Task Force - Fighters - Batman_5
+  - first:
+      213: -6404167756056901072
+    second: SNES - Justice League Task Force - Fighters - Batman_6
+  - first:
+      213: 5552609339582428191
+    second: SNES - Justice League Task Force - Fighters - Batman_7
+  - first:
+      213: 2580433754967201121
+    second: SNES - Justice League Task Force - Fighters - Batman_8
+  - first:
+      213: 4872125927664631095
+    second: SNES - Justice League Task Force - Fighters - Batman_9
+  - first:
+      213: 704416375025279490
+    second: SNES - Justice League Task Force - Fighters - Batman_10
+  - first:
+      213: -646452070253392974
+    second: SNES - Justice League Task Force - Fighters - Batman_11
+  - first:
+      213: 6344018706598381474
+    second: SNES - Justice League Task Force - Fighters - Batman_12
+  - first:
+      213: 5223429319774233454
+    second: SNES - Justice League Task Force - Fighters - Batman_13
+  - first:
+      213: 1790721390656861961
+    second: SNES - Justice League Task Force - Fighters - Batman_14
+  - first:
+      213: -8772555734014203534
+    second: SNES - Justice League Task Force - Fighters - Batman_15
+  - first:
+      213: 1892911853800612004
+    second: SNES - Justice League Task Force - Fighters - Batman_16
+  - first:
+      213: 8692097977712889221
+    second: SNES - Justice League Task Force - Fighters - Batman_17
+  - first:
+      213: -5220435056424153556
+    second: SNES - Justice League Task Force - Fighters - Batman_18
+  - first:
+      213: -5975789968562932262
+    second: SNES - Justice League Task Force - Fighters - Batman_19
+  - first:
+      213: 6154083398283585467
+    second: SNES - Justice League Task Force - Fighters - Batman_20
+  - first:
+      213: -3981376859195196470
+    second: SNES - Justice League Task Force - Fighters - Batman_21
+  - first:
+      213: 3978419685151945626
+    second: SNES - Justice League Task Force - Fighters - Batman_22
+  - first:
+      213: 3862860749703793071
+    second: SNES - Justice League Task Force - Fighters - Batman_23
+  - first:
+      213: 6600057357150278096
+    second: SNES - Justice League Task Force - Fighters - Batman_24
+  - first:
+      213: -2002388838067847119
+    second: SNES - Justice League Task Force - Fighters - Batman_25
+  - first:
+      213: 7040526890882781714
+    second: SNES - Justice League Task Force - Fighters - Batman_26
+  - first:
+      213: 3236464458107520629
+    second: SNES - Justice League Task Force - Fighters - Batman_27
+  - first:
+      213: 6375050645504824919
+    second: SNES - Justice League Task Force - Fighters - Batman_28
+  - first:
+      213: 8778363662306929330
+    second: SNES - Justice League Task Force - Fighters - Batman_29
+  - first:
+      213: 627850325433355211
+    second: SNES - Justice League Task Force - Fighters - Batman_30
+  - first:
+      213: -1058024579359903661
+    second: SNES - Justice League Task Force - Fighters - Batman_31
+  - first:
+      213: -430189037456231836
+    second: SNES - Justice League Task Force - Fighters - Batman_32
+  - first:
+      213: -7406834858157298828
+    second: SNES - Justice League Task Force - Fighters - Batman_33
+  - first:
+      213: 92151259744297776
+    second: SNES - Justice League Task Force - Fighters - Batman_34
+  - first:
+      213: -6452278056168963580
+    second: SNES - Justice League Task Force - Fighters - Batman_35
+  - first:
+      213: 3725506582141559852
+    second: SNES - Justice League Task Force - Fighters - Batman_36
+  - first:
+      213: -6349584506480846639
+    second: SNES - Justice League Task Force - Fighters - Batman_37
+  - first:
+      213: 486343671279010962
+    second: SNES - Justice League Task Force - Fighters - Batman_38
+  - first:
+      213: 1011698659950831963
+    second: SNES - Justice League Task Force - Fighters - Batman_39
+  - first:
+      213: -2265542585953894434
+    second: SNES - Justice League Task Force - Fighters - Batman_40
+  - first:
+      213: 4783807115252503901
+    second: SNES - Justice League Task Force - Fighters - Batman_41
+  - first:
+      213: -2146689254759793663
+    second: SNES - Justice League Task Force - Fighters - Batman_42
+  - first:
+      213: -4873647150559524415
+    second: SNES - Justice League Task Force - Fighters - Batman_43
+  - first:
+      213: 598923364116940844
+    second: SNES - Justice League Task Force - Fighters - Batman_44
+  - first:
+      213: -4933080291446250731
+    second: SNES - Justice League Task Force - Fighters - Batman_45
+  - first:
+      213: 1248567823385356299
+    second: SNES - Justice League Task Force - Fighters - Batman_46
+  - first:
+      213: 4200219989679454590
+    second: SNES - Justice League Task Force - Fighters - Batman_47
+  - first:
+      213: -6198898672993912095
+    second: SNES - Justice League Task Force - Fighters - Batman_48
+  - first:
+      213: -193603019020436597
+    second: SNES - Justice League Task Force - Fighters - Batman_49
+  - first:
+      213: 318169632267102134
+    second: SNES - Justice League Task Force - Fighters - Batman_50
+  - first:
+      213: 5939381350710819587
+    second: SNES - Justice League Task Force - Fighters - Batman_51
+  - first:
+      213: -5491212747193741272
+    second: SNES - Justice League Task Force - Fighters - Batman_52
+  - first:
+      213: 334558578700010757
+    second: SNES - Justice League Task Force - Fighters - Batman_53
+  - first:
+      213: -8302548531870556005
+    second: SNES - Justice League Task Force - Fighters - Batman_54
+  - first:
+      213: -713785875469378799
+    second: SNES - Justice League Task Force - Fighters - Batman_55
+  - first:
+      213: -7490688649642549064
+    second: SNES - Justice League Task Force - Fighters - Batman_56
+  - first:
+      213: -206161099007400559
+    second: SNES - Justice League Task Force - Fighters - Batman_57
+  - first:
+      213: -8320161949855612151
+    second: SNES - Justice League Task Force - Fighters - Batman_58
+  - first:
+      213: -323854514671614403
+    second: SNES - Justice League Task Force - Fighters - Batman_59
+  - first:
+      213: -3810946938139512825
+    second: SNES - Justice League Task Force - Fighters - Batman_60
+  - first:
+      213: -3324890119471633145
+    second: SNES - Justice League Task Force - Fighters - Batman_61
+  - first:
+      213: 3540292895848633199
+    second: SNES - Justice League Task Force - Fighters - Batman_62
+  - first:
+      213: 2649153194253747232
+    second: SNES - Justice League Task Force - Fighters - Batman_63
+  - first:
+      213: 3377625150619892195
+    second: SNES - Justice League Task Force - Fighters - Batman_64
+  - first:
+      213: -1415941076118752560
+    second: SNES - Justice League Task Force - Fighters - Batman_65
+  - first:
+      213: -5122183770066931199
+    second: SNES - Justice League Task Force - Fighters - Batman_66
+  - first:
+      213: 5817089877900787858
+    second: SNES - Justice League Task Force - Fighters - Batman_67
+  - first:
+      213: 412420419053687529
+    second: SNES - Justice League Task Force - Fighters - Batman_68
+  - first:
+      213: -9062036565095177279
+    second: SNES - Justice League Task Force - Fighters - Batman_69
+  - first:
+      213: 7609263187901412624
+    second: SNES - Justice League Task Force - Fighters - Batman_70
+  - first:
+      213: 5105476330164726526
+    second: SNES - Justice League Task Force - Fighters - Batman_71
+  - first:
+      213: -7875804225272044531
+    second: SNES - Justice League Task Force - Fighters - Batman_72
+  - first:
+      213: -7903530915307611673
+    second: SNES - Justice League Task Force - Fighters - Batman_73
+  - first:
+      213: 3965394906213889581
+    second: SNES - Justice League Task Force - Fighters - Batman_74
+  - first:
+      213: 4003519333803081537
+    second: SNES - Justice League Task Force - Fighters - Batman_75
+  - first:
+      213: -13080568423263263
+    second: SNES - Justice League Task Force - Fighters - Batman_76
+  - first:
+      213: 1918921086138406894
+    second: SNES - Justice League Task Force - Fighters - Batman_77
+  - first:
+      213: -124739456495659466
+    second: SNES - Justice League Task Force - Fighters - Batman_78
+  - first:
+      213: 7002312846139133881
+    second: SNES - Justice League Task Force - Fighters - Batman_79
+  - first:
+      213: -7704040651303499536
+    second: SNES - Justice League Task Force - Fighters - Batman_80
+  - first:
+      213: -1439800242340862587
+    second: SNES - Justice League Task Force - Fighters - Batman_81
+  - first:
+      213: 4402403904689511816
+    second: SNES - Justice League Task Force - Fighters - Batman_82
+  - first:
+      213: 6489223086603020952
+    second: SNES - Justice League Task Force - Fighters - Batman_83
+  - first:
+      213: -5151751487807191555
+    second: SNES - Justice League Task Force - Fighters - Batman_84
+  - first:
+      213: 8922981417075904809
+    second: SNES - Justice League Task Force - Fighters - Batman_85
+  - first:
+      213: -2178843210973743909
+    second: SNES - Justice League Task Force - Fighters - Batman_86
+  - first:
+      213: -5201407116516534097
+    second: SNES - Justice League Task Force - Fighters - Batman_87
+  - first:
+      213: -2825143596029643228
+    second: SNES - Justice League Task Force - Fighters - Batman_88
+  - first:
+      213: -4746744132384139713
+    second: SNES - Justice League Task Force - Fighters - Batman_89
+  - first:
+      213: -4732589504230372912
+    second: SNES - Justice League Task Force - Fighters - Batman_90
+  - first:
+      213: 1790127849804964251
+    second: SNES - Justice League Task Force - Fighters - Batman_91
+  - first:
+      213: -9061787679674849210
+    second: SNES - Justice League Task Force - Fighters - Batman_92
+  - first:
+      213: 6778035095789308762
+    second: SNES - Justice League Task Force - Fighters - Batman_93
+  - first:
+      213: -4558096719569483730
+    second: SNES - Justice League Task Force - Fighters - Batman_94
+  - first:
+      213: -6125708224911973102
+    second: SNES - Justice League Task Force - Fighters - Batman_95
+  - first:
+      213: 5480011617791169155
+    second: SNES - Justice League Task Force - Fighters - Batman_96
+  - first:
+      213: 2549137173445835464
+    second: SNES - Justice League Task Force - Fighters - Batman_97
+  - first:
+      213: -8115511962411727877
+    second: SNES - Justice League Task Force - Fighters - Batman_98
+  - first:
+      213: -165949113066266006
+    second: SNES - Justice League Task Force - Fighters - Batman_99
+  - first:
+      213: 3392396203855964063
+    second: SNES - Justice League Task Force - Fighters - Batman_100
+  - first:
+      213: 8251102844829706334
+    second: SNES - Justice League Task Force - Fighters - Batman_101
+  - first:
+      213: 5625914236238155023
+    second: SNES - Justice League Task Force - Fighters - Batman_102
+  - first:
+      213: -983654068545719617
+    second: SNES - Justice League Task Force - Fighters - Batman_103
+  - first:
+      213: 1621749794083731691
+    second: SNES - Justice League Task Force - Fighters - Batman_104
+  - first:
+      213: 3864763541327846450
+    second: SNES - Justice League Task Force - Fighters - Batman_105
+  - first:
+      213: 169687104541788235
+    second: SNES - Justice League Task Force - Fighters - Batman_106
+  - first:
+      213: 3904100807351983548
+    second: SNES - Justice League Task Force - Fighters - Batman_107
+  - first:
+      213: -4091563630463832839
+    second: SNES - Justice League Task Force - Fighters - Batman_108
+  - first:
+      213: -5766444147512932524
+    second: SNES - Justice League Task Force - Fighters - Batman_109
+  - first:
+      213: -4192334109698259264
+    second: SNES - Justice League Task Force - Fighters - Batman_110
+  - first:
+      213: -5153181224922302741
+    second: SNES - Justice League Task Force - Fighters - Batman_111
+  - first:
+      213: 4054288856241251080
+    second: SNES - Justice League Task Force - Fighters - Batman_112
+  - first:
+      213: 3504599043470838358
+    second: SNES - Justice League Task Force - Fighters - Batman_113
+  - first:
+      213: -137266572971454215
+    second: SNES - Justice League Task Force - Fighters - Batman_114
+  - first:
+      213: -5169190219119216301
+    second: SNES - Justice League Task Force - Fighters - Batman_115
+  - first:
+      213: 5429246205104156589
+    second: SNES - Justice League Task Force - Fighters - Batman_116
+  - first:
+      213: -7595001908023952594
+    second: SNES - Justice League Task Force - Fighters - Batman_117
+  - first:
+      213: 7705472442012972054
+    second: SNES - Justice League Task Force - Fighters - Batman_118
+  - first:
+      213: -1005901093965543798
+    second: SNES - Justice League Task Force - Fighters - Batman_119
+  - first:
+      213: 7731892141959012736
+    second: SNES - Justice League Task Force - Fighters - Batman_120
+  - first:
+      213: -8948230796798480632
+    second: SNES - Justice League Task Force - Fighters - Batman_121
+  - first:
+      213: -345774046678448461
+    second: SNES - Justice League Task Force - Fighters - Batman_122
+  - first:
+      213: -7221018095519504592
+    second: SNES - Justice League Task Force - Fighters - Batman_123
+  - first:
+      213: -2669693622669648607
+    second: SNES - Justice League Task Force - Fighters - Batman_124
+  - first:
+      213: 4238821734425372257
+    second: SNES - Justice League Task Force - Fighters - Batman_125
+  - first:
+      213: 6293116548726519542
+    second: SNES - Justice League Task Force - Fighters - Batman_126
+  - first:
+      213: -3184429751550791734
+    second: SNES - Justice League Task Force - Fighters - Batman_127
+  - first:
+      213: 6777417926365725424
+    second: SNES - Justice League Task Force - Fighters - Batman_128
+  - first:
+      213: -1680857609946660798
+    second: SNES - Justice League Task Force - Fighters - Batman_129
+  - first:
+      213: 1757513831765498344
+    second: SNES - Justice League Task Force - Fighters - Batman_130
+  - first:
+      213: 2523028906118964251
+    second: SNES - Justice League Task Force - Fighters - Batman_131
+  - first:
+      213: -1597430237692229880
+    second: SNES - Justice League Task Force - Fighters - Batman_132
+  - first:
+      213: -4289095377910778066
+    second: SNES - Justice League Task Force - Fighters - Batman_133
+  - first:
+      213: -3668233395918096800
+    second: SNES - Justice League Task Force - Fighters - Batman_134
+  - first:
+      213: -1523440242210727948
+    second: SNES - Justice League Task Force - Fighters - Batman_135
+  - first:
+      213: 6754662229010773166
+    second: SNES - Justice League Task Force - Fighters - Batman_136
+  - first:
+      213: -4899982233932156304
+    second: SNES - Justice League Task Force - Fighters - Batman_137
+  - first:
+      213: 317782920463509747
+    second: SNES - Justice League Task Force - Fighters - Batman_138
+  - first:
+      213: 6308567966011961514
+    second: SNES - Justice League Task Force - Fighters - Batman_139
+  - first:
+      213: -9036295573298384684
+    second: SNES - Justice League Task Force - Fighters - Batman_140
+  - first:
+      213: -6472743822463932178
+    second: SNES - Justice League Task Force - Fighters - Batman_141
+  - first:
+      213: 5922630706867408617
+    second: SNES - Justice League Task Force - Fighters - Batman_142
+  - first:
+      213: 5406631555972775521
+    second: SNES - Justice League Task Force - Fighters - Batman_143
+  - first:
+      213: -4624098490714011366
+    second: SNES - Justice League Task Force - Fighters - Batman_144
+  - first:
+      213: -577560164928886320
+    second: SNES - Justice League Task Force - Fighters - Batman_145
+  - first:
+      213: 551620054800865090
+    second: SNES - Justice League Task Force - Fighters - Batman_146
+  - first:
+      213: 8857308766453683126
+    second: SNES - Justice League Task Force - Fighters - Batman_147
+  - first:
+      213: 3425752835059155220
+    second: SNES - Justice League Task Force - Fighters - Batman_148
+  - first:
+      213: 2530861702253555520
+    second: SNES - Justice League Task Force - Fighters - Batman_149
+  - first:
+      213: -3044971445083664120
+    second: SNES - Justice League Task Force - Fighters - Batman_150
+  - first:
+      213: 7536190863251716823
+    second: SNES - Justice League Task Force - Fighters - Batman_151
+  - first:
+      213: 8086390412230540391
+    second: SNES - Justice League Task Force - Fighters - Batman_152
+  - first:
+      213: 5272054487727898729
+    second: SNES - Justice League Task Force - Fighters - Batman_153
+  - first:
+      213: 8395451465289143828
+    second: SNES - Justice League Task Force - Fighters - Batman_154
+  - first:
+      213: 1882838596314767736
+    second: SNES - Justice League Task Force - Fighters - Batman_155
+  - first:
+      213: 731196484186008306
+    second: SNES - Justice League Task Force - Fighters - Batman_156
+  - first:
+      213: 6488950742860327644
+    second: SNES - Justice League Task Force - Fighters - Batman_157
+  - first:
+      213: -4394947359656305404
+    second: SNES - Justice League Task Force - Fighters - Batman_158
+  - first:
+      213: 619466808580838114
+    second: SNES - Justice League Task Force - Fighters - Batman_159
+  - first:
+      213: 4518200498885415833
+    second: SNES - Justice League Task Force - Fighters - Batman_160
+  - first:
+      213: -2790147469454502975
+    second: SNES - Justice League Task Force - Fighters - Batman_161
+  - first:
+      213: 1200875874213351705
+    second: SNES - Justice League Task Force - Fighters - Batman_162
+  - first:
+      213: -8551919311118411991
+    second: SNES - Justice League Task Force - Fighters - Batman_163
+  - first:
+      213: -5195305905348783335
+    second: SNES - Justice League Task Force - Fighters - Batman_164
+  - first:
+      213: 4305201740701361847
+    second: SNES - Justice League Task Force - Fighters - Batman_165
+  - first:
+      213: -4991708154857918210
+    second: SNES - Justice League Task Force - Fighters - Batman_166
+  - first:
+      213: -4759997076151513747
+    second: SNES - Justice League Task Force - Fighters - Batman_167
+  - first:
+      213: -8844553098602022775
+    second: SNES - Justice League Task Force - Fighters - Batman_168
+  - first:
+      213: -5698753042002186293
+    second: SNES - Justice League Task Force - Fighters - Batman_169
+  - first:
+      213: -2297759360311791647
+    second: SNES - Justice League Task Force - Fighters - Batman_170
+  - first:
+      213: -453680166175511910
+    second: SNES - Justice League Task Force - Fighters - Batman_171
+  - first:
+      213: -4386680205623449752
+    second: SNES - Justice League Task Force - Fighters - Batman_172
+  - first:
+      213: -430417980392366737
+    second: SNES - Justice League Task Force - Fighters - Batman_173
+  - first:
+      213: -7272565489083595232
+    second: SNES - Justice League Task Force - Fighters - Batman_174
+  - first:
+      213: 3653921092891234561
+    second: SNES - Justice League Task Force - Fighters - Batman_175
+  - first:
+      213: 7059844062655197385
+    second: SNES - Justice League Task Force - Fighters - Batman_176
+  - first:
+      213: 3575633689556915092
+    second: SNES - Justice League Task Force - Fighters - Batman_177
+  - first:
+      213: -2247186796822251383
+    second: SNES - Justice League Task Force - Fighters - Batman_178
+  - first:
+      213: -1605346142449800284
+    second: SNES - Justice League Task Force - Fighters - Batman_179
+  - first:
+      213: 5220017213263014131
+    second: SNES - Justice League Task Force - Fighters - Batman_180
+  - first:
+      213: 7034333294777683173
+    second: SNES - Justice League Task Force - Fighters - Batman_181
+  - first:
+      213: 4363192737162990353
+    second: SNES - Justice League Task Force - Fighters - Batman_182
+  - first:
+      213: 3346460969565839153
+    second: SNES - Justice League Task Force - Fighters - Batman_183
+  - first:
+      213: -2850934906243377173
+    second: SNES - Justice League Task Force - Fighters - Batman_184
+  - first:
+      213: -1454913536552109004
+    second: SNES - Justice League Task Force - Fighters - Batman_185
+  - first:
+      213: -5464238114891296471
+    second: SNES - Justice League Task Force - Fighters - Batman_186
+  - first:
+      213: 56806395448815218
+    second: SNES - Justice League Task Force - Fighters - Batman_187
+  - first:
+      213: 5532626694875220248
+    second: SNES - Justice League Task Force - Fighters - Batman_188
+  - first:
+      213: 8865740952075749910
+    second: SNES - Justice League Task Force - Fighters - Batman_189
+  - first:
+      213: -6983982579220064957
+    second: SNES - Justice League Task Force - Fighters - Batman_190
+  - first:
+      213: -2265124855621727798
+    second: SNES - Justice League Task Force - Fighters - Batman_191
+  - first:
+      213: -790039274169925760
+    second: SNES - Justice League Task Force - Fighters - Batman_192
+  - first:
+      213: 3804585432662700045
+    second: SNES - Justice League Task Force - Fighters - Batman_193
+  - first:
+      213: 25907893842158281
+    second: SNES - Justice League Task Force - Fighters - Batman_194
+  - first:
+      213: 4555537661288834034
+    second: SNES - Justice League Task Force - Fighters - Batman_195
+  - first:
+      213: -4388705922931732451
+    second: SNES - Justice League Task Force - Fighters - Batman_196
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_0
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 2304
+        width: 54
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d7fffdea76e03a00800000000000000
+      internalID: 734340154914764753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_1
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 2304
+        width: 55
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c54afeda345d9e90800000000000000
+      internalID: -7017360032547584574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_2
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 2304
+        width: 54
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ff9f00278883c40800000000000000
+      internalID: 5492289768802352982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_3
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 2304
+        width: 55
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 021c47bc278cd82a0800000000000000
+      internalID: -6733505472483770080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_4
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 2301
+        width: 74
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f404e26cf19b3e0f0800000000000000
+      internalID: -1088823138773483441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_5
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 2301
+        width: 78
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05c09799c8fd7d770800000000000000
+      internalID: 8635616605469477968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_6
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 2301
+        width: 77
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03ac73a4b53df17a0800000000000000
+      internalID: -6404167756056901072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_7
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 2301
+        width: 74
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f14b35e76c4de0d40800000000000000
+      internalID: 5552609339582428191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_8
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 2304
+        width: 47
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1655f3314da8fc320800000000000000
+      internalID: 2580433754967201121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_9
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 2335
+        width: 104
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73dbb63b7b44d9340800000000000000
+      internalID: 4872125927664631095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_17
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 2193
+        width: 71
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58dc77ade0980a870800000000000000
+      internalID: 8692097977712889221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_18
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 2193
+        width: 64
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e87d8a9f94d87b0800000000000000
+      internalID: -5220435056424153556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_19
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 2193
+        width: 59
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5b6774faab11da0800000000000000
+      internalID: -5975789968562932262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_20
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 2193
+        width: 60
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb762d8be32b76550800000000000000
+      internalID: 6154083398283585467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_21
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 2193
+        width: 66
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acbb5be37de4fb8c0800000000000000
+      internalID: -3981376859195196470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_22
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 2084
+        width: 58
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9337e400af263730800000000000000
+      internalID: 3978419685151945626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_23
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 2084
+        width: 71
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa9c4e2b263ab9530800000000000000
+      internalID: 3862860749703793071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_24
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 2083
+        width: 61
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d1552e923d189b50800000000000000
+      internalID: 6600057357150278096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_25
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 2083
+        width: 82
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13042ccf5f51634e0800000000000000
+      internalID: -2002388838067847119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_26
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 2083
+        width: 65
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21257aaa7e9f4b160800000000000000
+      internalID: 7040526890882781714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_27
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 2083
+        width: 54
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5760da1f64b3aec20800000000000000
+      internalID: 3236464458107520629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_28
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 2083
+        width: 69
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756907e19cab87850800000000000000
+      internalID: 6375050645504824919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_29
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 2083
+        width: 103
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba6009bd3303d970800000000000000
+      internalID: 8778363662306929330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_30
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1974
+        width: 52
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb81936b8296b800800000000000000
+      internalID: 627850325433355211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_31
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1974
+        width: 64
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 350fe9f20442151f0800000000000000
+      internalID: -1058024579359903661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_32
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 1974
+        width: 91
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46277248959a70af0800000000000000
+      internalID: -430189037456231836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_33
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 1975
+        width: 63
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47bad8980f2a53990800000000000000
+      internalID: -7406834858157298828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_34
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 1975
+        width: 74
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 033e9ae1513674100800000000000000
+      internalID: 92151259744297776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_35
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 1975
+        width: 80
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40240062b47e476a0800000000000000
+      internalID: -6452278056168963580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_36
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 1975
+        width: 88
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c246de47f78a3b330800000000000000
+      internalID: 3725506582141559852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_37
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1975
+        width: 47
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d892eb688eb1e7a0800000000000000
+      internalID: -6349584506480846639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_38
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 1969
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29448550ef6dfb600800000000000000
+      internalID: 486343671279010962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_39
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 1835
+        width: 48
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59ab1e22964a0e00800000000000000
+      internalID: 1011698659950831963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_40
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1865
+        width: 64
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edfb2bc750d2f80e0800000000000000
+      internalID: -2265542585953894434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_41
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 1835
+        width: 52
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d559c92c93f736240800000000000000
+      internalID: 4783807115252503901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_42
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1835
+        width: 63
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10cf4e61f7d6532e0800000000000000
+      internalID: -2146689254759793663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_43
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 1835
+        width: 48
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c90e4efcb35d5cb0800000000000000
+      internalID: -4873647150559524415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_44
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 1835
+        width: 73
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c284fdd50adcf4800800000000000000
+      internalID: 598923364116940844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_45
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 1835
+        width: 65
+        height: 83
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 513addb8c9d2a8bb0800000000000000
+      internalID: -4933080291446250731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_46
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1835
+        width: 63
+        height: 70
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08edd6f1ddc35110800000000000000
+      internalID: 1248567823385356299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_47
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 1835
+        width: 52
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e79b65fa3dd2a4a30800000000000000
+      internalID: 4200219989679454590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_48
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1835
+        width: 63
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eabe85008619f9a0800000000000000
+      internalID: -6198898672993912095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_49
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1716
+        width: 66
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8bf7d7741f205df0800000000000000
+      internalID: -193603019020436597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_50
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 1716
+        width: 81
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b7e895489d5a6400800000000000000
+      internalID: 318169632267102134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_51
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 1716
+        width: 66
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30bb2bacedbec6250800000000000000
+      internalID: 5939381350710819587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_52
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 1716
+        width: 101
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8209b61a91b4bc3b0800000000000000
+      internalID: -5491212747193741272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_53
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 1716
+        width: 66
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50549f7314794a400800000000000000
+      internalID: 334558578700010757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_54
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 1716
+        width: 57
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b902a6b591c67cc80800000000000000
+      internalID: -8302548531870556005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_55
+      rect:
+        serializedVersion: 2
+        x: 519
+        y: 1716
+        width: 66
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11bd4fe278f1816f0800000000000000
+      internalID: -713785875469378799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_56
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1716
+        width: 75
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b0610b4c5abb0890800000000000000
+      internalID: -7490688649642549064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_57
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 1716
+        width: 120
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195e82f9291932df0800000000000000
+      internalID: -206161099007400559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_58
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1623
+        width: 80
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9038229e9c8d88c80800000000000000
+      internalID: -8320161949855612151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_59
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 1623
+        width: 75
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d368716e800718bf0800000000000000
+      internalID: -323854514671614403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_60
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 1623
+        width: 120
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 700f45673fbcc1bc0800000000000000
+      internalID: -3810946938139512825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_61
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1527
+        width: 63
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70defa76d0e9bd1d0800000000000000
+      internalID: -3324890119471633145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_62
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1527
+        width: 70
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6395e9a1a5a12130800000000000000
+      internalID: 3540292895848633199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_63
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 1527
+        width: 70
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 024061b5bcea3c420800000000000000
+      internalID: 2649153194253747232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_64
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 1527
+        width: 83
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9bf17dd2cbfde20800000000000000
+      internalID: 3377625150619892195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_65
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 1527
+        width: 72
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d2be0fd711995ce0800000000000000
+      internalID: -1415941076118752560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_66
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 1527
+        width: 88
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 102b3e6eff85ae8b0800000000000000
+      internalID: -5122183770066931199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_67
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 1527
+        width: 71
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2900cc67c647ab050800000000000000
+      internalID: 5817089877900787858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_68
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1433
+        width: 72
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e210df9f2639b500800000000000000
+      internalID: 412420419053687529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_69
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 1433
+        width: 80
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c3a6ebb1cd2d3280800000000000000
+      internalID: -9062036565095177279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_70
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 1433
+        width: 91
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 015f155cd88899960800000000000000
+      internalID: 7609263187901412624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_71
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 1433
+        width: 89
+        height: 79
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa22ac1cab4ad640800000000000000
+      internalID: 5105476330164726526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_72
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 1433
+        width: 61
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d04a320f8c583b290800000000000000
+      internalID: -7875804225272044531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_73
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1343
+        width: 69
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e995c9d184015290800000000000000
+      internalID: -7903530915307611673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_74
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 1343
+        width: 80
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26b50b58a9e70730800000000000000
+      internalID: 3965394906213889581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_75
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 1343
+        width: 82
+        height: 62
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14fbdbe5f9b5f8730800000000000000
+      internalID: 4003519333803081537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_76
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 1343
+        width: 104
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e3dba5da4781dff0800000000000000
+      internalID: -13080568423263263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_77
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 1259
+        width: 73
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7594b9f8061aa10800000000000000
+      internalID: 1918921086138406894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_78
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1259
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636d91e0026d44ef0800000000000000
+      internalID: -124739456495659466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_79
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 1259
+        width: 73
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf07480f663d2160800000000000000
+      internalID: 7002312846139133881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_80
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 1259
+        width: 93
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f8c2eb68dfb51590800000000000000
+      internalID: -7704040651303499536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_81
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 1259
+        width: 60
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58560c7de4dc40ce0800000000000000
+      internalID: -1439800242340862587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_82
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 1253
+        width: 78
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d9fc0c60b781d30800000000000000
+      internalID: 4402403904689511816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_83
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1144
+        width: 89
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89aac31140a5e0a50800000000000000
+      internalID: 6489223086603020952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_84
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 1144
+        width: 66
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df58926215d4188b0800000000000000
+      internalID: -5151751487807191555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_85
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 1144
+        width: 57
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9219836a25cc4db70800000000000000
+      internalID: 8922981417075904809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_86
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 1144
+        width: 68
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd473a4c4a133c1e0800000000000000
+      internalID: -2178843210973743909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_87
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 1144
+        width: 58
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa8d7d729c3e0d7b0800000000000000
+      internalID: -5201407116516534097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_88
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1024
+        width: 89
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 426fe2f1ed21bc8d0800000000000000
+      internalID: -2825143596029643228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_89
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 1024
+        width: 66
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f36d2956c5d202eb0800000000000000
+      internalID: -4746744132384139713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_90
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 1024
+        width: 88
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d94b949be6725eb0800000000000000
+      internalID: -4732589504230372912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_91
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 1024
+        width: 84
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b91a82e7bcfc7d810800000000000000
+      internalID: 1790127849804964251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_92
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 1024
+        width: 73
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64828f2ed101e3280800000000000000
+      internalID: -9061787679674849210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_93
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 1024
+        width: 63
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b07af020b601e50800000000000000
+      internalID: 6778035095789308762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_94
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 914
+        width: 54
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e280032fe236eb0c0800000000000000
+      internalID: -4558096719569483730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_95
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 914
+        width: 55
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 215ee6823dc1dfaa0800000000000000
+      internalID: -6125708224911973102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_96
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 914
+        width: 68
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 382d4733889ec0c40800000000000000
+      internalID: 5480011617791169155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_97
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 914
+        width: 56
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ca7bfad0ca506320800000000000000
+      internalID: 2549137173445835464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_98
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 970
+        width: 68
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf304063ed8ef5f80800000000000000
+      internalID: -8115511962411727877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_99
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 993
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a62e4e0392e62bdf0800000000000000
+      internalID: -165949113066266006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_100
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 960
+        width: 28
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f97e73caf56341f20800000000000000
+      internalID: 3392396203855964063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_101
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 979
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e582a47325ec18270800000000000000
+      internalID: 8251102844829706334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_102
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 967
+        width: 42
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0dc9c3c033431e40800000000000000
+      internalID: 5625914236238155023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_103
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 969
+        width: 41
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2f67616db5952f0800000000000000
+      internalID: -983654068545719617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_104
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 969
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be87ce668dc918610800000000000000
+      internalID: 1621749794083731691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_105
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 978
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c1ab5e6f562a530800000000000000
+      internalID: 3864763541327846450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_106
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 967
+        width: 42
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b488d25c589da5200800000000000000
+      internalID: 169687104541788235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_107
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 967
+        width: 28
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbdd78ddff62e2630800000000000000
+      internalID: 3904100807351983548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_108
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 971
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fcab4e5e88d737c0800000000000000
+      internalID: -4091563630463832839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_109
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 794
+        width: 57
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4578c5a899979ffa0800000000000000
+      internalID: -5766444147512932524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_110
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 794
+        width: 87
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c68ea3d656d1d5c0800000000000000
+      internalID: -4192334109698259264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_111
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 794
+        width: 82
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be63b498af83c78b0800000000000000
+      internalID: -5153181224922302741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_112
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 836
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 803a515fb3ab34830800000000000000
+      internalID: 4054288856241251080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_113
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 794
+        width: 59
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ac04a0346d2a030800000000000000
+      internalID: 3504599043470838358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_114
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 794
+        width: 49
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0508677c4581ef0800000000000000
+      internalID: -137266572971454215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_115
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 794
+        width: 64
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 359b9fc12e85348b0800000000000000
+      internalID: -5169190219119216301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_116
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 794
+        width: 91
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dafee5d78ae885b40800000000000000
+      internalID: 5429246205104156589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_117
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 794
+        width: 91
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b71d33102299690800000000000000
+      internalID: -7595001908023952594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_118
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 794
+        width: 91
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 614beb45c565fea60800000000000000
+      internalID: 7705472442012972054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_119
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 794
+        width: 64
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a86c107d8425a02f0800000000000000
+      internalID: -1005901093965543798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_120
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 615
+        width: 54
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 081e91310f23d4b60800000000000000
+      internalID: 7731892141959012736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_121
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 615
+        width: 48
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80fad94008f71d380800000000000000
+      internalID: -8948230796798480632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_122
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 615
+        width: 61
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b68e272650933bf0800000000000000
+      internalID: -345774046678448461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_123
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 703
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03764ebfc4ac9cb90800000000000000
+      internalID: -7221018095519504592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_124
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 713
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12d56a97bc753fad0800000000000000
+      internalID: -2669693622669648607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_125
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 688
+        width: 19
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16621a2c8e153da30800000000000000
+      internalID: 4238821734425372257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_126
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 615
+        width: 54
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f6f9f0a824a55750800000000000000
+      internalID: 6293116548726519542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_127
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 615
+        width: 55
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf21a64302aec3d0800000000000000
+      internalID: -3184429751550791734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_128
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 687
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2c46b12b93e0e50800000000000000
+      internalID: 6777417926365725424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_129
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 695
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2400e19c8e46ca8e0800000000000000
+      internalID: -1680857609946660798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_130
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 649
+        width: 41
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9d73ea481f36810800000000000000
+      internalID: 1757513831765498344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_131
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 672
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b14634b2c69930320800000000000000
+      internalID: 2523028906118964251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_132
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 681
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80703e099a9c4d9e0800000000000000
+      internalID: -1597430237692229880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_133
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 618
+        width: 45
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e27bbd77a721a74c0800000000000000
+      internalID: -4289095377910778066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_134
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 639
+        width: 47
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 066b31b5921d71dc0800000000000000
+      internalID: -3668233395918096800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_135
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 625
+        width: 53
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f79e76db27abdae0800000000000000
+      internalID: -1523440242210727948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_136
+      rect:
+        serializedVersion: 2
+        x: 679
+        y: 661
+        width: 34
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea47fe172816dbd50800000000000000
+      internalID: 6754662229010773166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_137
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 503
+        width: 62
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 072bfb49e14cffbb0800000000000000
+      internalID: -4899982233932156304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_138
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 503
+        width: 63
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f8e9e9e1edf86400800000000000000
+      internalID: 317782920463509747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_139
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 503
+        width: 73
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa03d8f04298c8750800000000000000
+      internalID: 6308567966011961514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_140
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 502
+        width: 62
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d07d1c6d01a89280800000000000000
+      internalID: -9036295573298384684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_141
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 502
+        width: 63
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8eeeb99c13c26a0800000000000000
+      internalID: -6472743822463932178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_142
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 502
+        width: 73
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ee07aa9f39613250800000000000000
+      internalID: 5922630706867408617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_143
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 407
+        width: 71
+        height: 73
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16ebc2d21c6380b40800000000000000
+      internalID: 5406631555972775521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_144
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 407
+        width: 70
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1942961ce6e3dfb0800000000000000
+      internalID: -4624098490714011366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_145
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 407
+        width: 70
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d96ffc07181cf7f0800000000000000
+      internalID: -577560164928886320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_146
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 283
+        width: 63
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2471369648fb7a700800000000000000
+      internalID: 551620054800865090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_147
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 283
+        width: 54
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3dc62256b7bea70800000000000000
+      internalID: 8857308766453683126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_148
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 283
+        width: 54
+        height: 91
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4110df59d08ba8f20800000000000000
+      internalID: 3425752835059155220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_149
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 283
+        width: 54
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04fa6722f4d6f1320800000000000000
+      internalID: 2530861702253555520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_150
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 346
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80194988a961eb5d0800000000000000
+      internalID: -3044971445083664120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_151
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 165
+        width: 90
+        height: 71
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dab9a369ade59860800000000000000
+      internalID: 7536190863251716823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_152
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 165
+        width: 94
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c30248c31a83070800000000000000
+      internalID: 8086390412230540391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_153
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 165
+        width: 94
+        height: 52
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9608681cf991a2940800000000000000
+      internalID: 5272054487727898729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_154
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 165
+        width: 108
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 416979d60a2a28470800000000000000
+      internalID: 8395451465289143828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_155
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 165
+        width: 81
+        height: 80
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871acb64abf212a10800000000000000
+      internalID: 1882838596314767736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_156
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 165
+        width: 98
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2faebec045bb52a00800000000000000
+      internalID: 731196484186008306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_157
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 165
+        width: 63
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda623912526d0a50800000000000000
+      internalID: 6488950742860327644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_158
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 24
+        width: 74
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40d152d69a20203c0800000000000000
+      internalID: -4394947359656305404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_159
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 106
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e21b93c7c9c89800800000000000000
+      internalID: 619466808580838114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_160
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 106
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993de005a6fd3be30800000000000000
+      internalID: 4518200498885415833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_161
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 22
+        width: 65
+        height: 98
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c3953cc8a76749d0800000000000000
+      internalID: -2790147469454502975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_162
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 105
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 911d2ddbe3e5aa010800000000000000
+      internalID: 1200875874213351705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_163
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 105
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 927dbf052ba715980800000000000000
+      internalID: -8551919311118411991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_164
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 105
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91352341ec096e7b0800000000000000
+      internalID: -5195305905348783335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_165
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 105
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b6e5e85c262fbb30800000000000000
+      internalID: 4305201740701361847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_166
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 102
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef0f54f51e3e9bab0800000000000000
+      internalID: -4991708154857918210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_167
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 105
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d4718f0e711fdb0800000000000000
+      internalID: -4759997076151513747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_168
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 105
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 988feb831d5d14580800000000000000
+      internalID: -8844553098602022775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_169
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 105
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf68c43d46f9e0b0800000000000000
+      internalID: -5698753042002186293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_170
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 105
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef694d2908bc10e0800000000000000
+      internalID: -2297759360311791647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_171
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 105
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ae775ea4434b9f0800000000000000
+      internalID: -453680166175511910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_172
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 105
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 867a39838916f13c0800000000000000
+      internalID: -4386680205623449752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_173
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 102
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6d95c59029d60af0800000000000000
+      internalID: -430417980392366737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_174
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 105
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02648692838a21b90800000000000000
+      internalID: -7272565489083595232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_175
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 105
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 101d61befd555b230800000000000000
+      internalID: 3653921092891234561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_176
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 105
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0b63435ca99f160800000000000000
+      internalID: 7059844062655197385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_177
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 105
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49395f865e33f9130800000000000000
+      internalID: 3575633689556915092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_178
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 105
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 988367fa38360d0e0800000000000000
+      internalID: -2247186796822251383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_179
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 105
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ab6cbd503aa8b9e0800000000000000
+      internalID: -1605346142449800284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_180
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 105
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f867f5aff9317840800000000000000
+      internalID: 5220017213263014131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_181
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 105
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec4de2bcd8fe9160800000000000000
+      internalID: 7034333294777683173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_182
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 102
+        width: 6
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1131a216dac2d8c30800000000000000
+      internalID: 4363192737162990353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_183
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 85
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13f5ea18584017e20800000000000000
+      internalID: 3346460969565839153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_184
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 82
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be71a93cec17f68d0800000000000000
+      internalID: -2850934906243377173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_185
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 82
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c77e2d8db1fcbe0800000000000000
+      internalID: -1454913536552109004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_186
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 85
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92111c1a2602b24b0800000000000000
+      internalID: -5464238114891296471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_187
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 81
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e62bd9d11d9c000800000000000000
+      internalID: 56806395448815218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_188
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 85
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81981e67aa6d7cc40800000000000000
+      internalID: 5532626694875220248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_189
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 81
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61acb175c60790b70800000000000000
+      internalID: 8865740952075749910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_190
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 85
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3455210d8d8e31f90800000000000000
+      internalID: -6983982579220064957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_191
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 85
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac942c8e1f8a090e0800000000000000
+      internalID: -2265124855621727798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_192
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 85
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f7e7847773905f0800000000000000
+      internalID: -790039274169925760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_193
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 85
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d007c7f1b4a9cc430800000000000000
+      internalID: 3804585432662700045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_194
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 81
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c22759971b0c5000800000000000000
+      internalID: 25907893842158281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_195
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 82
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f3e80edd55883f30800000000000000
+      internalID: 4555537661288834034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SNES - Justice League Task Force - Fighters - Batman_196
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 85
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d105008273f2813c0800000000000000
+      internalID: -4388705922931732451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 88d494fc69fef0c4f8e6322c440835fb
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SNES - Justice League Task Force - Fighters - Batman_0: 734340154914764753
+      SNES - Justice League Task Force - Fighters - Batman_1: -7017360032547584574
+      SNES - Justice League Task Force - Fighters - Batman_10: 704416375025279490
+      SNES - Justice League Task Force - Fighters - Batman_100: 3392396203855964063
+      SNES - Justice League Task Force - Fighters - Batman_101: 8251102844829706334
+      SNES - Justice League Task Force - Fighters - Batman_102: 5625914236238155023
+      SNES - Justice League Task Force - Fighters - Batman_103: -983654068545719617
+      SNES - Justice League Task Force - Fighters - Batman_104: 1621749794083731691
+      SNES - Justice League Task Force - Fighters - Batman_105: 3864763541327846450
+      SNES - Justice League Task Force - Fighters - Batman_106: 169687104541788235
+      SNES - Justice League Task Force - Fighters - Batman_107: 3904100807351983548
+      SNES - Justice League Task Force - Fighters - Batman_108: -4091563630463832839
+      SNES - Justice League Task Force - Fighters - Batman_109: -5766444147512932524
+      SNES - Justice League Task Force - Fighters - Batman_11: -646452070253392974
+      SNES - Justice League Task Force - Fighters - Batman_110: -4192334109698259264
+      SNES - Justice League Task Force - Fighters - Batman_111: -5153181224922302741
+      SNES - Justice League Task Force - Fighters - Batman_112: 4054288856241251080
+      SNES - Justice League Task Force - Fighters - Batman_113: 3504599043470838358
+      SNES - Justice League Task Force - Fighters - Batman_114: -137266572971454215
+      SNES - Justice League Task Force - Fighters - Batman_115: -5169190219119216301
+      SNES - Justice League Task Force - Fighters - Batman_116: 5429246205104156589
+      SNES - Justice League Task Force - Fighters - Batman_117: -7595001908023952594
+      SNES - Justice League Task Force - Fighters - Batman_118: 7705472442012972054
+      SNES - Justice League Task Force - Fighters - Batman_119: -1005901093965543798
+      SNES - Justice League Task Force - Fighters - Batman_12: 6344018706598381474
+      SNES - Justice League Task Force - Fighters - Batman_120: 7731892141959012736
+      SNES - Justice League Task Force - Fighters - Batman_121: -8948230796798480632
+      SNES - Justice League Task Force - Fighters - Batman_122: -345774046678448461
+      SNES - Justice League Task Force - Fighters - Batman_123: -7221018095519504592
+      SNES - Justice League Task Force - Fighters - Batman_124: -2669693622669648607
+      SNES - Justice League Task Force - Fighters - Batman_125: 4238821734425372257
+      SNES - Justice League Task Force - Fighters - Batman_126: 6293116548726519542
+      SNES - Justice League Task Force - Fighters - Batman_127: -3184429751550791734
+      SNES - Justice League Task Force - Fighters - Batman_128: 6777417926365725424
+      SNES - Justice League Task Force - Fighters - Batman_129: -1680857609946660798
+      SNES - Justice League Task Force - Fighters - Batman_13: 5223429319774233454
+      SNES - Justice League Task Force - Fighters - Batman_130: 1757513831765498344
+      SNES - Justice League Task Force - Fighters - Batman_131: 2523028906118964251
+      SNES - Justice League Task Force - Fighters - Batman_132: -1597430237692229880
+      SNES - Justice League Task Force - Fighters - Batman_133: -4289095377910778066
+      SNES - Justice League Task Force - Fighters - Batman_134: -3668233395918096800
+      SNES - Justice League Task Force - Fighters - Batman_135: -1523440242210727948
+      SNES - Justice League Task Force - Fighters - Batman_136: 6754662229010773166
+      SNES - Justice League Task Force - Fighters - Batman_137: -4899982233932156304
+      SNES - Justice League Task Force - Fighters - Batman_138: 317782920463509747
+      SNES - Justice League Task Force - Fighters - Batman_139: 6308567966011961514
+      SNES - Justice League Task Force - Fighters - Batman_14: 1790721390656861961
+      SNES - Justice League Task Force - Fighters - Batman_140: -9036295573298384684
+      SNES - Justice League Task Force - Fighters - Batman_141: -6472743822463932178
+      SNES - Justice League Task Force - Fighters - Batman_142: 5922630706867408617
+      SNES - Justice League Task Force - Fighters - Batman_143: 5406631555972775521
+      SNES - Justice League Task Force - Fighters - Batman_144: -4624098490714011366
+      SNES - Justice League Task Force - Fighters - Batman_145: -577560164928886320
+      SNES - Justice League Task Force - Fighters - Batman_146: 551620054800865090
+      SNES - Justice League Task Force - Fighters - Batman_147: 8857308766453683126
+      SNES - Justice League Task Force - Fighters - Batman_148: 3425752835059155220
+      SNES - Justice League Task Force - Fighters - Batman_149: 2530861702253555520
+      SNES - Justice League Task Force - Fighters - Batman_15: -8772555734014203534
+      SNES - Justice League Task Force - Fighters - Batman_150: -3044971445083664120
+      SNES - Justice League Task Force - Fighters - Batman_151: 7536190863251716823
+      SNES - Justice League Task Force - Fighters - Batman_152: 8086390412230540391
+      SNES - Justice League Task Force - Fighters - Batman_153: 5272054487727898729
+      SNES - Justice League Task Force - Fighters - Batman_154: 8395451465289143828
+      SNES - Justice League Task Force - Fighters - Batman_155: 1882838596314767736
+      SNES - Justice League Task Force - Fighters - Batman_156: 731196484186008306
+      SNES - Justice League Task Force - Fighters - Batman_157: 6488950742860327644
+      SNES - Justice League Task Force - Fighters - Batman_158: -4394947359656305404
+      SNES - Justice League Task Force - Fighters - Batman_159: 619466808580838114
+      SNES - Justice League Task Force - Fighters - Batman_16: 1892911853800612004
+      SNES - Justice League Task Force - Fighters - Batman_160: 4518200498885415833
+      SNES - Justice League Task Force - Fighters - Batman_161: -2790147469454502975
+      SNES - Justice League Task Force - Fighters - Batman_162: 1200875874213351705
+      SNES - Justice League Task Force - Fighters - Batman_163: -8551919311118411991
+      SNES - Justice League Task Force - Fighters - Batman_164: -5195305905348783335
+      SNES - Justice League Task Force - Fighters - Batman_165: 4305201740701361847
+      SNES - Justice League Task Force - Fighters - Batman_166: -4991708154857918210
+      SNES - Justice League Task Force - Fighters - Batman_167: -4759997076151513747
+      SNES - Justice League Task Force - Fighters - Batman_168: -8844553098602022775
+      SNES - Justice League Task Force - Fighters - Batman_169: -5698753042002186293
+      SNES - Justice League Task Force - Fighters - Batman_17: 8692097977712889221
+      SNES - Justice League Task Force - Fighters - Batman_170: -2297759360311791647
+      SNES - Justice League Task Force - Fighters - Batman_171: -453680166175511910
+      SNES - Justice League Task Force - Fighters - Batman_172: -4386680205623449752
+      SNES - Justice League Task Force - Fighters - Batman_173: -430417980392366737
+      SNES - Justice League Task Force - Fighters - Batman_174: -7272565489083595232
+      SNES - Justice League Task Force - Fighters - Batman_175: 3653921092891234561
+      SNES - Justice League Task Force - Fighters - Batman_176: 7059844062655197385
+      SNES - Justice League Task Force - Fighters - Batman_177: 3575633689556915092
+      SNES - Justice League Task Force - Fighters - Batman_178: -2247186796822251383
+      SNES - Justice League Task Force - Fighters - Batman_179: -1605346142449800284
+      SNES - Justice League Task Force - Fighters - Batman_18: -5220435056424153556
+      SNES - Justice League Task Force - Fighters - Batman_180: 5220017213263014131
+      SNES - Justice League Task Force - Fighters - Batman_181: 7034333294777683173
+      SNES - Justice League Task Force - Fighters - Batman_182: 4363192737162990353
+      SNES - Justice League Task Force - Fighters - Batman_183: 3346460969565839153
+      SNES - Justice League Task Force - Fighters - Batman_184: -2850934906243377173
+      SNES - Justice League Task Force - Fighters - Batman_185: -1454913536552109004
+      SNES - Justice League Task Force - Fighters - Batman_186: -5464238114891296471
+      SNES - Justice League Task Force - Fighters - Batman_187: 56806395448815218
+      SNES - Justice League Task Force - Fighters - Batman_188: 5532626694875220248
+      SNES - Justice League Task Force - Fighters - Batman_189: 8865740952075749910
+      SNES - Justice League Task Force - Fighters - Batman_19: -5975789968562932262
+      SNES - Justice League Task Force - Fighters - Batman_190: -6983982579220064957
+      SNES - Justice League Task Force - Fighters - Batman_191: -2265124855621727798
+      SNES - Justice League Task Force - Fighters - Batman_192: -790039274169925760
+      SNES - Justice League Task Force - Fighters - Batman_193: 3804585432662700045
+      SNES - Justice League Task Force - Fighters - Batman_194: 25907893842158281
+      SNES - Justice League Task Force - Fighters - Batman_195: 4555537661288834034
+      SNES - Justice League Task Force - Fighters - Batman_196: -4388705922931732451
+      SNES - Justice League Task Force - Fighters - Batman_2: 5492289768802352982
+      SNES - Justice League Task Force - Fighters - Batman_20: 6154083398283585467
+      SNES - Justice League Task Force - Fighters - Batman_21: -3981376859195196470
+      SNES - Justice League Task Force - Fighters - Batman_22: 3978419685151945626
+      SNES - Justice League Task Force - Fighters - Batman_23: 3862860749703793071
+      SNES - Justice League Task Force - Fighters - Batman_24: 6600057357150278096
+      SNES - Justice League Task Force - Fighters - Batman_25: -2002388838067847119
+      SNES - Justice League Task Force - Fighters - Batman_26: 7040526890882781714
+      SNES - Justice League Task Force - Fighters - Batman_27: 3236464458107520629
+      SNES - Justice League Task Force - Fighters - Batman_28: 6375050645504824919
+      SNES - Justice League Task Force - Fighters - Batman_29: 8778363662306929330
+      SNES - Justice League Task Force - Fighters - Batman_3: -6733505472483770080
+      SNES - Justice League Task Force - Fighters - Batman_30: 627850325433355211
+      SNES - Justice League Task Force - Fighters - Batman_31: -1058024579359903661
+      SNES - Justice League Task Force - Fighters - Batman_32: -430189037456231836
+      SNES - Justice League Task Force - Fighters - Batman_33: -7406834858157298828
+      SNES - Justice League Task Force - Fighters - Batman_34: 92151259744297776
+      SNES - Justice League Task Force - Fighters - Batman_35: -6452278056168963580
+      SNES - Justice League Task Force - Fighters - Batman_36: 3725506582141559852
+      SNES - Justice League Task Force - Fighters - Batman_37: -6349584506480846639
+      SNES - Justice League Task Force - Fighters - Batman_38: 486343671279010962
+      SNES - Justice League Task Force - Fighters - Batman_39: 1011698659950831963
+      SNES - Justice League Task Force - Fighters - Batman_4: -1088823138773483441
+      SNES - Justice League Task Force - Fighters - Batman_40: -2265542585953894434
+      SNES - Justice League Task Force - Fighters - Batman_41: 4783807115252503901
+      SNES - Justice League Task Force - Fighters - Batman_42: -2146689254759793663
+      SNES - Justice League Task Force - Fighters - Batman_43: -4873647150559524415
+      SNES - Justice League Task Force - Fighters - Batman_44: 598923364116940844
+      SNES - Justice League Task Force - Fighters - Batman_45: -4933080291446250731
+      SNES - Justice League Task Force - Fighters - Batman_46: 1248567823385356299
+      SNES - Justice League Task Force - Fighters - Batman_47: 4200219989679454590
+      SNES - Justice League Task Force - Fighters - Batman_48: -6198898672993912095
+      SNES - Justice League Task Force - Fighters - Batman_49: -193603019020436597
+      SNES - Justice League Task Force - Fighters - Batman_5: 8635616605469477968
+      SNES - Justice League Task Force - Fighters - Batman_50: 318169632267102134
+      SNES - Justice League Task Force - Fighters - Batman_51: 5939381350710819587
+      SNES - Justice League Task Force - Fighters - Batman_52: -5491212747193741272
+      SNES - Justice League Task Force - Fighters - Batman_53: 334558578700010757
+      SNES - Justice League Task Force - Fighters - Batman_54: -8302548531870556005
+      SNES - Justice League Task Force - Fighters - Batman_55: -713785875469378799
+      SNES - Justice League Task Force - Fighters - Batman_56: -7490688649642549064
+      SNES - Justice League Task Force - Fighters - Batman_57: -206161099007400559
+      SNES - Justice League Task Force - Fighters - Batman_58: -8320161949855612151
+      SNES - Justice League Task Force - Fighters - Batman_59: -323854514671614403
+      SNES - Justice League Task Force - Fighters - Batman_6: -6404167756056901072
+      SNES - Justice League Task Force - Fighters - Batman_60: -3810946938139512825
+      SNES - Justice League Task Force - Fighters - Batman_61: -3324890119471633145
+      SNES - Justice League Task Force - Fighters - Batman_62: 3540292895848633199
+      SNES - Justice League Task Force - Fighters - Batman_63: 2649153194253747232
+      SNES - Justice League Task Force - Fighters - Batman_64: 3377625150619892195
+      SNES - Justice League Task Force - Fighters - Batman_65: -1415941076118752560
+      SNES - Justice League Task Force - Fighters - Batman_66: -5122183770066931199
+      SNES - Justice League Task Force - Fighters - Batman_67: 5817089877900787858
+      SNES - Justice League Task Force - Fighters - Batman_68: 412420419053687529
+      SNES - Justice League Task Force - Fighters - Batman_69: -9062036565095177279
+      SNES - Justice League Task Force - Fighters - Batman_7: 5552609339582428191
+      SNES - Justice League Task Force - Fighters - Batman_70: 7609263187901412624
+      SNES - Justice League Task Force - Fighters - Batman_71: 5105476330164726526
+      SNES - Justice League Task Force - Fighters - Batman_72: -7875804225272044531
+      SNES - Justice League Task Force - Fighters - Batman_73: -7903530915307611673
+      SNES - Justice League Task Force - Fighters - Batman_74: 3965394906213889581
+      SNES - Justice League Task Force - Fighters - Batman_75: 4003519333803081537
+      SNES - Justice League Task Force - Fighters - Batman_76: -13080568423263263
+      SNES - Justice League Task Force - Fighters - Batman_77: 1918921086138406894
+      SNES - Justice League Task Force - Fighters - Batman_78: -124739456495659466
+      SNES - Justice League Task Force - Fighters - Batman_79: 7002312846139133881
+      SNES - Justice League Task Force - Fighters - Batman_8: 2580433754967201121
+      SNES - Justice League Task Force - Fighters - Batman_80: -7704040651303499536
+      SNES - Justice League Task Force - Fighters - Batman_81: -1439800242340862587
+      SNES - Justice League Task Force - Fighters - Batman_82: 4402403904689511816
+      SNES - Justice League Task Force - Fighters - Batman_83: 6489223086603020952
+      SNES - Justice League Task Force - Fighters - Batman_84: -5151751487807191555
+      SNES - Justice League Task Force - Fighters - Batman_85: 8922981417075904809
+      SNES - Justice League Task Force - Fighters - Batman_86: -2178843210973743909
+      SNES - Justice League Task Force - Fighters - Batman_87: -5201407116516534097
+      SNES - Justice League Task Force - Fighters - Batman_88: -2825143596029643228
+      SNES - Justice League Task Force - Fighters - Batman_89: -4746744132384139713
+      SNES - Justice League Task Force - Fighters - Batman_9: 4872125927664631095
+      SNES - Justice League Task Force - Fighters - Batman_90: -4732589504230372912
+      SNES - Justice League Task Force - Fighters - Batman_91: 1790127849804964251
+      SNES - Justice League Task Force - Fighters - Batman_92: -9061787679674849210
+      SNES - Justice League Task Force - Fighters - Batman_93: 6778035095789308762
+      SNES - Justice League Task Force - Fighters - Batman_94: -4558096719569483730
+      SNES - Justice League Task Force - Fighters - Batman_95: -6125708224911973102
+      SNES - Justice League Task Force - Fighters - Batman_96: 5480011617791169155
+      SNES - Justice League Task Force - Fighters - Batman_97: 2549137173445835464
+      SNES - Justice League Task Force - Fighters - Batman_98: -8115511962411727877
+      SNES - Justice League Task Force - Fighters - Batman_99: -165949113066266006
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

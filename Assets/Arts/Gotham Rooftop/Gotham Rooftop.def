@@ -1,0 +1,120 @@
+
+[Info]
+name = "Gotham Rooftop"
+Auther= Supaman2525
+
+[Camera]
+startx = 0
+starty = 0
+boundleft = -47
+boundright = 47
+boundhigh = -220
+boundlow = 0
+verticalfollow = .9
+floortension = 50
+tension = 50
+
+[PlayerInfo]
+p1startx = -85
+p1starty = 0
+p1startz = 0
+p1facing = 1
+
+p2startx = 85
+p2starty = 0
+p2startz = 0
+p2facing = -1
+
+leftbound  = -1000 
+rightbound =  1000 
+topbound  =  0
+botbound  =  0
+
+[Scaling]
+topz     = 0       
+botz     = 50     
+topscale = 1       
+botscale = 1.2     
+
+[Bound]
+screenleft = 25
+screenright = 25
+
+
+[StageInfo]
+zoffset = 230
+autoturn = 1
+resetBG = 1
+
+[Shadow]
+color = 0,0,0
+yscale = 0
+
+[Music]
+bgmusic = sound/Gotham Rooftop.mp3
+
+[BGdef]
+spr = Gotham Rooftop.sff
+
+[BG Night City]
+type  = normal
+spriteno = 0,0
+start = 0,0
+delta = .33,1
+mask  = 1
+
+[BG Buliding 1]
+type  = normal
+spriteno = 1,0
+start = 0,0
+delta = 1,1
+mask  = 1
+
+[BG Buliding 2]
+type  = normal
+spriteno = 2,0
+start = 0,0
+delta = 1,1
+mask  = 1
+
+[BG Rooftop]
+type  = normal
+spriteno = 3,0
+start = 0,0
+delta = 1,1
+mask  = 1
+
+[BG smoke]
+type  = anim
+actionno = 4
+start = 0,0
+delta = 1,1
+mask  = 1
+
+[BG snow 1]
+type  = normal
+spriteno = 5,0
+start = 0,0
+delta = 2,2
+trans = add
+mask  = 1
+layerno = 1
+tile = 1,1
+velocity = 1,2
+
+[BG snow 2]
+type  = normal
+spriteno = 6,0
+start = 0,0
+delta = 2.2,2.2
+trans = add
+mask  = 1
+layerno = 1
+tile = 1,1
+velocity = 1.5,3
+
+[Begin Action 4]
+4,0,0,0, 5 
+4,1,0,0, 5
+4,2,0,0, 5
+

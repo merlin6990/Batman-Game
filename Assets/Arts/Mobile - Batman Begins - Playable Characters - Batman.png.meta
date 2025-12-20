@@ -1,0 +1,2938 @@
+fileFormatVersion: 2
+guid: 85509cc1a3a0ad444985becb2ab57f40
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4259358007261646705
+    second: Mobile - Batman Begins - Playable Characters - Batman_0
+  - first:
+      213: 5687116034752948584
+    second: Mobile - Batman Begins - Playable Characters - Batman_1
+  - first:
+      213: -573128696064085642
+    second: Mobile - Batman Begins - Playable Characters - Batman_2
+  - first:
+      213: -8430677814220702396
+    second: Mobile - Batman Begins - Playable Characters - Batman_3
+  - first:
+      213: 7957326913887582625
+    second: Mobile - Batman Begins - Playable Characters - Batman_4
+  - first:
+      213: 2564727097850403567
+    second: Mobile - Batman Begins - Playable Characters - Batman_5
+  - first:
+      213: -6972553317856467541
+    second: Mobile - Batman Begins - Playable Characters - Batman_6
+  - first:
+      213: -1867875418135540091
+    second: Mobile - Batman Begins - Playable Characters - Batman_7
+  - first:
+      213: -955657652897976326
+    second: Mobile - Batman Begins - Playable Characters - Batman_8
+  - first:
+      213: 1083824332043929601
+    second: Mobile - Batman Begins - Playable Characters - Batman_9
+  - first:
+      213: 1187322595662006928
+    second: Mobile - Batman Begins - Playable Characters - Batman_10
+  - first:
+      213: 5673193040402374117
+    second: Mobile - Batman Begins - Playable Characters - Batman_11
+  - first:
+      213: 3396333240124360936
+    second: Mobile - Batman Begins - Playable Characters - Batman_12
+  - first:
+      213: 7623947604491366639
+    second: Mobile - Batman Begins - Playable Characters - Batman_13
+  - first:
+      213: -2563127934003188405
+    second: Mobile - Batman Begins - Playable Characters - Batman_14
+  - first:
+      213: -7831290719527855460
+    second: Mobile - Batman Begins - Playable Characters - Batman_15
+  - first:
+      213: 6410451242208119047
+    second: Mobile - Batman Begins - Playable Characters - Batman_16
+  - first:
+      213: -8793672480776132329
+    second: Mobile - Batman Begins - Playable Characters - Batman_17
+  - first:
+      213: 3374247228406689757
+    second: Mobile - Batman Begins - Playable Characters - Batman_18
+  - first:
+      213: -4033993399130865987
+    second: Mobile - Batman Begins - Playable Characters - Batman_19
+  - first:
+      213: 48324847735584463
+    second: Mobile - Batman Begins - Playable Characters - Batman_20
+  - first:
+      213: 7990779841816796410
+    second: Mobile - Batman Begins - Playable Characters - Batman_21
+  - first:
+      213: -7957837533904649608
+    second: Mobile - Batman Begins - Playable Characters - Batman_22
+  - first:
+      213: -4261597808012277491
+    second: Mobile - Batman Begins - Playable Characters - Batman_23
+  - first:
+      213: 6052326082074764505
+    second: Mobile - Batman Begins - Playable Characters - Batman_24
+  - first:
+      213: 1238278284532141012
+    second: Mobile - Batman Begins - Playable Characters - Batman_25
+  - first:
+      213: -86269083279756844
+    second: Mobile - Batman Begins - Playable Characters - Batman_26
+  - first:
+      213: 4819763539640845894
+    second: Mobile - Batman Begins - Playable Characters - Batman_27
+  - first:
+      213: -4169497203296439039
+    second: Mobile - Batman Begins - Playable Characters - Batman_28
+  - first:
+      213: 3332434683003069342
+    second: Mobile - Batman Begins - Playable Characters - Batman_29
+  - first:
+      213: 4587207193464594249
+    second: Mobile - Batman Begins - Playable Characters - Batman_30
+  - first:
+      213: 8605207346684639538
+    second: Mobile - Batman Begins - Playable Characters - Batman_31
+  - first:
+      213: -3423275309786711235
+    second: Mobile - Batman Begins - Playable Characters - Batman_32
+  - first:
+      213: -3385525109100620725
+    second: Mobile - Batman Begins - Playable Characters - Batman_33
+  - first:
+      213: 691814255199866334
+    second: Mobile - Batman Begins - Playable Characters - Batman_34
+  - first:
+      213: -3871081022670076325
+    second: Mobile - Batman Begins - Playable Characters - Batman_35
+  - first:
+      213: 3157784047346637764
+    second: Mobile - Batman Begins - Playable Characters - Batman_36
+  - first:
+      213: 3326578099335100330
+    second: Mobile - Batman Begins - Playable Characters - Batman_37
+  - first:
+      213: -2229015471721772957
+    second: Mobile - Batman Begins - Playable Characters - Batman_38
+  - first:
+      213: -717605219600888474
+    second: Mobile - Batman Begins - Playable Characters - Batman_39
+  - first:
+      213: 5650803869322151473
+    second: Mobile - Batman Begins - Playable Characters - Batman_40
+  - first:
+      213: -158355364870056632
+    second: Mobile - Batman Begins - Playable Characters - Batman_41
+  - first:
+      213: 1168122837012065656
+    second: Mobile - Batman Begins - Playable Characters - Batman_42
+  - first:
+      213: -3670243556087195477
+    second: Mobile - Batman Begins - Playable Characters - Batman_43
+  - first:
+      213: 5918429147471569341
+    second: Mobile - Batman Begins - Playable Characters - Batman_44
+  - first:
+      213: -6713926510222430949
+    second: Mobile - Batman Begins - Playable Characters - Batman_45
+  - first:
+      213: -3176301307230419457
+    second: Mobile - Batman Begins - Playable Characters - Batman_46
+  - first:
+      213: -1998208149835901838
+    second: Mobile - Batman Begins - Playable Characters - Batman_47
+  - first:
+      213: 1045675178192982645
+    second: Mobile - Batman Begins - Playable Characters - Batman_48
+  - first:
+      213: 6236409762468097758
+    second: Mobile - Batman Begins - Playable Characters - Batman_49
+  - first:
+      213: -1754735785089252242
+    second: Mobile - Batman Begins - Playable Characters - Batman_50
+  - first:
+      213: 555983881900243029
+    second: Mobile - Batman Begins - Playable Characters - Batman_51
+  - first:
+      213: 4556613354148167144
+    second: Mobile - Batman Begins - Playable Characters - Batman_52
+  - first:
+      213: 9182576923336530866
+    second: Mobile - Batman Begins - Playable Characters - Batman_53
+  - first:
+      213: 853643354097421303
+    second: Mobile - Batman Begins - Playable Characters - Batman_54
+  - first:
+      213: -4923554152110254551
+    second: Mobile - Batman Begins - Playable Characters - Batman_55
+  - first:
+      213: -2786684673382543832
+    second: Mobile - Batman Begins - Playable Characters - Batman_56
+  - first:
+      213: -2104328803097389097
+    second: Mobile - Batman Begins - Playable Characters - Batman_57
+  - first:
+      213: 8575758954169399179
+    second: Mobile - Batman Begins - Playable Characters - Batman_58
+  - first:
+      213: 5922891403032690101
+    second: Mobile - Batman Begins - Playable Characters - Batman_59
+  - first:
+      213: 6243558629159413551
+    second: Mobile - Batman Begins - Playable Characters - Batman_60
+  - first:
+      213: 528871110286025419
+    second: Mobile - Batman Begins - Playable Characters - Batman_61
+  - first:
+      213: -309431566496148343
+    second: Mobile - Batman Begins - Playable Characters - Batman_62
+  - first:
+      213: 4916616721091980796
+    second: Mobile - Batman Begins - Playable Characters - Batman_63
+  - first:
+      213: 2067735482400715518
+    second: Mobile - Batman Begins - Playable Characters - Batman_64
+  - first:
+      213: 4505717882106998422
+    second: Mobile - Batman Begins - Playable Characters - Batman_65
+  - first:
+      213: 5036291905462946406
+    second: Mobile - Batman Begins - Playable Characters - Batman_66
+  - first:
+      213: -1574087588903700359
+    second: Mobile - Batman Begins - Playable Characters - Batman_67
+  - first:
+      213: -7896380625013486452
+    second: Mobile - Batman Begins - Playable Characters - Batman_68
+  - first:
+      213: -6655054206895351199
+    second: Mobile - Batman Begins - Playable Characters - Batman_69
+  - first:
+      213: -1076581588197246834
+    second: Mobile - Batman Begins - Playable Characters - Batman_70
+  - first:
+      213: 1620720025923260784
+    second: Mobile - Batman Begins - Playable Characters - Batman_71
+  - first:
+      213: 2069123369016368733
+    second: Mobile - Batman Begins - Playable Characters - Batman_72
+  - first:
+      213: -7960083159374620080
+    second: Mobile - Batman Begins - Playable Characters - Batman_73
+  - first:
+      213: 2049119954642468665
+    second: Mobile - Batman Begins - Playable Characters - Batman_74
+  - first:
+      213: -7198598159891207839
+    second: Mobile - Batman Begins - Playable Characters - Batman_75
+  - first:
+      213: -8268697561707485507
+    second: Mobile - Batman Begins - Playable Characters - Batman_76
+  - first:
+      213: 1405613961358259957
+    second: Mobile - Batman Begins - Playable Characters - Batman_77
+  - first:
+      213: -3502339504580693612
+    second: Mobile - Batman Begins - Playable Characters - Batman_78
+  - first:
+      213: -751736224862054528
+    second: Mobile - Batman Begins - Playable Characters - Batman_79
+  - first:
+      213: -1926727794995939057
+    second: Mobile - Batman Begins - Playable Characters - Batman_80
+  - first:
+      213: 5949976107445846748
+    second: Mobile - Batman Begins - Playable Characters - Batman_81
+  - first:
+      213: -7871747473103877099
+    second: Mobile - Batman Begins - Playable Characters - Batman_82
+  - first:
+      213: -8039913960716371706
+    second: Mobile - Batman Begins - Playable Characters - Batman_83
+  - first:
+      213: -3717697558844394841
+    second: Mobile - Batman Begins - Playable Characters - Batman_84
+  - first:
+      213: 684001144953123870
+    second: Mobile - Batman Begins - Playable Characters - Batman_85
+  - first:
+      213: 8018924796119958036
+    second: Mobile - Batman Begins - Playable Characters - Batman_86
+  - first:
+      213: 2657576861080593416
+    second: Mobile - Batman Begins - Playable Characters - Batman_87
+  - first:
+      213: -2350778453605849730
+    second: Mobile - Batman Begins - Playable Characters - Batman_88
+  - first:
+      213: -8370106438945105737
+    second: Mobile - Batman Begins - Playable Characters - Batman_89
+  - first:
+      213: -2091685536186174501
+    second: Mobile - Batman Begins - Playable Characters - Batman_90
+  - first:
+      213: -2800617876503458815
+    second: Mobile - Batman Begins - Playable Characters - Batman_91
+  - first:
+      213: -7071339650117786654
+    second: Mobile - Batman Begins - Playable Characters - Batman_92
+  - first:
+      213: -6077141737691963076
+    second: Mobile - Batman Begins - Playable Characters - Batman_93
+  - first:
+      213: 5443742568929456910
+    second: Mobile - Batman Begins - Playable Characters - Batman_94
+  - first:
+      213: -1343706192191195776
+    second: Mobile - Batman Begins - Playable Characters - Batman_95
+  - first:
+      213: 3431114297123907572
+    second: Mobile - Batman Begins - Playable Characters - Batman_96
+  - first:
+      213: 4756274293789809532
+    second: Mobile - Batman Begins - Playable Characters - Batman_97
+  - first:
+      213: -5490837310635235962
+    second: Mobile - Batman Begins - Playable Characters - Batman_98
+  - first:
+      213: 3367147607490116756
+    second: Mobile - Batman Begins - Playable Characters - Batman_99
+  - first:
+      213: 5379300572035701831
+    second: Mobile - Batman Begins - Playable Characters - Batman_100
+  - first:
+      213: -6145006492957201612
+    second: Mobile - Batman Begins - Playable Characters - Batman_101
+  - first:
+      213: 6276294585802263494
+    second: Mobile - Batman Begins - Playable Characters - Batman_102
+  - first:
+      213: 5389873800784696720
+    second: Mobile - Batman Begins - Playable Characters - Batman_103
+  - first:
+      213: 129081335006541719
+    second: Mobile - Batman Begins - Playable Characters - Batman_104
+  - first:
+      213: -5555068838556547013
+    second: Mobile - Batman Begins - Playable Characters - Batman_105
+  - first:
+      213: 8320109320707548016
+    second: Mobile - Batman Begins - Playable Characters - Batman_106
+  - first:
+      213: -5836743384891280502
+    second: Mobile - Batman Begins - Playable Characters - Batman_107
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 414
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17fcb026a874c1b30800000000000000
+      internalID: 4259358007261646705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_1
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 414
+        width: 21
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869a0e7e6e1bcee40800000000000000
+      internalID: 5687116034752948584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_2
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 414
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671748ccc76db08f0800000000000000
+      internalID: -573128696064085642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_3
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 413
+        width: 90
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44dbb931237300b80800000000000000
+      internalID: -8430677814220702396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_4
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 374
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a9bcef1baa1e6e60800000000000000
+      internalID: 7957326913887582625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_5
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 375
+        width: 47
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea113df4bdb79320800000000000000
+      internalID: 2564727097850403567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_6
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 401
+        width: 47
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5a1b713b38c3f90800000000000000
+      internalID: -6972553317856467541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_7
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 411
+        width: 26
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58ec8512439f316e0800000000000000
+      internalID: -1867875418135540091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 374
+        width: 53
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: affe1209d62dcb2f0800000000000000
+      internalID: -955657652897976326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_9
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 337
+        width: 45
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1084766dc748a0f00800000000000000
+      internalID: 1083824332043929601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_10
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 374
+        width: 53
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a8a3c2c973a7010800000000000000
+      internalID: 1187322595662006928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_11
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 337
+        width: 45
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5edd66b230b3bbe40800000000000000
+      internalID: 5673193040402374117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_12
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 371
+        width: 57
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e8c67c5613322f20800000000000000
+      internalID: 3396333240124360936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_13
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 372
+        width: 41
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe0f5efe3f3bdc960800000000000000
+      internalID: 7623947604491366639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 338
+        width: 37
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4debdb59b0fd6cd0800000000000000
+      internalID: -2563127934003188405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_15
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 340
+        width: 43
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9a9ab1259aa15390800000000000000
+      internalID: -7831290719527855460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_16
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 339
+        width: 59
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 709c6c5d07f76f850800000000000000
+      internalID: 6410451242208119047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_17
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 338
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 719e538387996f580800000000000000
+      internalID: -8793672480776132329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_18
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 340
+        width: 38
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddfe6890afbb3de20800000000000000
+      internalID: 3374247228406689757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_19
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 302
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbeb88260606408c0800000000000000
+      internalID: -4033993399130865987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_20
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 306
+        width: 36
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6ba17613faba000800000000000000
+      internalID: 48324847735584463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_21
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 306
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afc97dddde3f4ee60800000000000000
+      internalID: 7990779841816796410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_22
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 304
+        width: 38
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 872c753ece4109190800000000000000
+      internalID: -7957837533904649608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_23
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 304
+        width: 38
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0948dd5f53cbd4c0800000000000000
+      internalID: -4261597808012277491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_24
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 307
+        width: 48
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d4e5ea418e2ef350800000000000000
+      internalID: 6052326082074764505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_25
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 270
+        width: 50
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db4e920a8f3f2110800000000000000
+      internalID: 1238278284532141012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_26
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 272
+        width: 41
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d1f200d9b28dcef0800000000000000
+      internalID: -86269083279756844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_27
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 272
+        width: 40
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6460ca1376d33e240800000000000000
+      internalID: 4819763539640845894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_28
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 272
+        width: 44
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105f7817268f226c0800000000000000
+      internalID: -4169497203296439039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_29
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 272
+        width: 38
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93e69d20bf2f3e20800000000000000
+      internalID: 3332434683003069342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_30
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 270
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94fd29d63a809af30800000000000000
+      internalID: 4587207193464594249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_31
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 269
+        width: 51
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23938bd4d76db6770800000000000000
+      internalID: 8605207346684639538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 188
+        width: 36
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b3cc73e351e70d0800000000000000
+      internalID: -3423275309786711235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_33
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 229
+        width: 37
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4454edb9d23401d0800000000000000
+      internalID: -3385525109100620725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_34
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 229
+        width: 30
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd4db35661d99900800000000000000
+      internalID: 691814255199866334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_35
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 229
+        width: 49
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b568efad158274ac0800000000000000
+      internalID: -3871081022670076325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_36
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 182
+        width: 40
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cbdd734cd3b2db20800000000000000
+      internalID: 3157784047346637764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_37
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 228
+        width: 53
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa7767808216a2e20800000000000000
+      internalID: 3326578099335100330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_38
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 189
+        width: 38
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3688c210d32f011e0800000000000000
+      internalID: -2229015471721772957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_39
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 185
+        width: 38
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d09b4dadd8a06f0800000000000000
+      internalID: -717605219600888474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_40
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 185
+        width: 38
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 136895e0e20bb6e40800000000000000
+      internalID: 5650803869322151473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_41
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 187
+        width: 38
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84594a872a86dcdf0800000000000000
+      internalID: -158355364870056632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_42
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 187
+        width: 49
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d20220881063010800000000000000
+      internalID: 1168122837012065656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_43
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 122
+        width: 22
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba891487eeca01dc0800000000000000
+      internalID: -3670243556087195477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_44
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 122
+        width: 16
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db16c53d3fb722250800000000000000
+      internalID: 5918429147471569341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_45
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 128
+        width: 25
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d2d1e296753d2a0800000000000000
+      internalID: -6713926510222430949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_46
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 127
+        width: 27
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff50ce23ac28be3d0800000000000000
+      internalID: -3176301307230419457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_47
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 130
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2749db15640f444e0800000000000000
+      internalID: -1998208149835901838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_48
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 130
+        width: 38
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 572d2aac80cf28e00800000000000000
+      internalID: 1045675178192982645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_49
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 130
+        width: 45
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede60b513ad2c8650800000000000000
+      internalID: 6236409762468097758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_50
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 154
+        width: 52
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64c617b91de5a7e0800000000000000
+      internalID: -1754735785089252242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_51
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 82
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558b185156047b700800000000000000
+      internalID: 555983881900243029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_52
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 137
+        width: 58
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed7dc024b75c3f30800000000000000
+      internalID: 4556613354148167144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_53
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 82
+        width: 35
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb5c267f011f6f70800000000000000
+      internalID: 9182576923336530866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_54
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 82
+        width: 64
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb89d59b10c8db00800000000000000
+      internalID: 853643354097421303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_55
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 119
+        width: 26
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9269113b5950cabb0800000000000000
+      internalID: -4923554152110254551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_56
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 83
+        width: 40
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e0206dd05b359d0800000000000000
+      internalID: -2786684673382543832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_57
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 83
+        width: 34
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d7d1c05a1cebc2e0800000000000000
+      internalID: -2104328803097389097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_58
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 83
+        width: 43
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8774ae1557330770800000000000000
+      internalID: 8575758954169399179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_59
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 20
+        width: 24
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd7af8a956523250800000000000000
+      internalID: 5922891403032690101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_60
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 83
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f272f515e7395a650800000000000000
+      internalID: 6243558629159413551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_61
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 71
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc2a094097de65700800000000000000
+      internalID: 528871110286025419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_62
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 71
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98454b431ada4bbf0800000000000000
+      internalID: -309431566496148343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_63
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 71
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfdee65cbd45b3440800000000000000
+      internalID: 4916616721091980796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_64
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 71
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef237f5477212bc10800000000000000
+      internalID: 2067735482400715518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_65
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 71
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69eec1d9a86878e30800000000000000
+      internalID: 4505717882106998422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_66
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 71
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a4b4afdc084e540800000000000000
+      internalID: 5036291905462946406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_67
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 71
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9783b028da7b72ae0800000000000000
+      internalID: -1574087588903700359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_68
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 71
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8c4bca88ab6a6290800000000000000
+      internalID: -7896380625013486452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_69
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 71
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a9805757f74a3a0800000000000000
+      internalID: -6655054206895351199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_70
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 71
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e88f6cfdfb63f01f0800000000000000
+      internalID: -1076581588197246834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_71
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 71
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0719481d644fd7610800000000000000
+      internalID: 1620720025923260784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_72
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 71
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e1eaecdb007bc10800000000000000
+      internalID: 2069123369016368733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_73
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 71
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a18e67a8a188190800000000000000
+      internalID: -7960083159374620080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_74
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 71
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ff0a6fdbfef6c10800000000000000
+      internalID: 2049119954642468665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_75
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 70
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16967e60d11791c90800000000000000
+      internalID: -7198598159891207839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_76
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 71
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db66947806faf3d80800000000000000
+      internalID: -8268697561707485507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_77
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 69
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f6b61a537eb18310800000000000000
+      internalID: 1405613961358259957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_78
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 71
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49176aad6c0356fc0800000000000000
+      internalID: -3502339504580693612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_79
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 71
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 087dd48e2eb4195f0800000000000000
+      internalID: -751736224862054528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_80
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 71
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0935685743e245e0800000000000000
+      internalID: -1926727794995939057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_81
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 59
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd20f52debf829250800000000000000
+      internalID: 5949976107445846748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_82
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 71
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c8018216fe1c290800000000000000
+      internalID: -7871747473103877099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_83
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 71
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 609fbca99dc7c6090800000000000000
+      internalID: -8039913960716371706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_84
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 71
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a23eb674c5186cc0800000000000000
+      internalID: -3717697558844394841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_85
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 69
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1434e6da6f0e7900800000000000000
+      internalID: 684001144953123870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_86
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 59
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4124d41bd91f84f60800000000000000
+      internalID: 8018924796119958036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_87
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 57
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 804a100231c91e420800000000000000
+      internalID: 2657576861080593416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_88
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 57
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e756e2f837b506fd0800000000000000
+      internalID: -2350778453605849730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_89
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 59
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8977e5a8867db80800000000000000
+      internalID: -8370106438945105737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_90
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 57
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3fcc94617d8f2e0800000000000000
+      internalID: -2091685536186174501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_91
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 59
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c076f21e43229d0800000000000000
+      internalID: -2800617876503458815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_92
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 59
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e32894cd0e8ddd90800000000000000
+      internalID: -7071339650117786654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_93
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 59
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c31ab23a9c7a9aba0800000000000000
+      internalID: -6077141737691963076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_94
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 59
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0376b5360f0c8b40800000000000000
+      internalID: 5443742568929456910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_95
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 58
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08573f366523a5de0800000000000000
+      internalID: -1343706192191195776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_96
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 59
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f7a5df3644cd9f20800000000000000
+      internalID: 3431114297123907572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_97
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 59
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7bd9a7354ea10240800000000000000
+      internalID: 4756274293789809532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_98
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 59
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6852024ce80acc3b0800000000000000
+      internalID: -5490837310635235962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_99
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 58
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49c31cab8e28abe20800000000000000
+      internalID: 3367147607490116756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_100
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 59
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c5e389e5d17aa40800000000000000
+      internalID: 5379300572035701831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_101
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 59
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b21dcf62d88baa0800000000000000
+      internalID: -6145006492957201612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_102
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 59
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cb837c2ca0e91750800000000000000
+      internalID: 6276294585802263494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_103
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 59
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095d4ff3aadacca40800000000000000
+      internalID: 5389873800784696720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_104
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 59
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797b2305ac69ac100800000000000000
+      internalID: 129081335006541719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_105
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 36
+        width: 178
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38cef6c25e68e2b0800000000000000
+      internalID: -5555068838556547013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_106
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 0
+        width: 178
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 073a0396857f67370800000000000000
+      internalID: 8320109320707548016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mobile - Batman Begins - Playable Characters - Batman_107
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 17
+        width: 72
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83b17ad0d8bffea0800000000000000
+      internalID: -5836743384891280502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mobile - Batman Begins - Playable Characters - Batman_0: 4259358007261646705
+      Mobile - Batman Begins - Playable Characters - Batman_1: 5687116034752948584
+      Mobile - Batman Begins - Playable Characters - Batman_10: 1187322595662006928
+      Mobile - Batman Begins - Playable Characters - Batman_100: 5379300572035701831
+      Mobile - Batman Begins - Playable Characters - Batman_101: -6145006492957201612
+      Mobile - Batman Begins - Playable Characters - Batman_102: 6276294585802263494
+      Mobile - Batman Begins - Playable Characters - Batman_103: 5389873800784696720
+      Mobile - Batman Begins - Playable Characters - Batman_104: 129081335006541719
+      Mobile - Batman Begins - Playable Characters - Batman_105: -5555068838556547013
+      Mobile - Batman Begins - Playable Characters - Batman_106: 8320109320707548016
+      Mobile - Batman Begins - Playable Characters - Batman_107: -5836743384891280502
+      Mobile - Batman Begins - Playable Characters - Batman_11: 5673193040402374117
+      Mobile - Batman Begins - Playable Characters - Batman_12: 3396333240124360936
+      Mobile - Batman Begins - Playable Characters - Batman_13: 7623947604491366639
+      Mobile - Batman Begins - Playable Characters - Batman_14: -2563127934003188405
+      Mobile - Batman Begins - Playable Characters - Batman_15: -7831290719527855460
+      Mobile - Batman Begins - Playable Characters - Batman_16: 6410451242208119047
+      Mobile - Batman Begins - Playable Characters - Batman_17: -8793672480776132329
+      Mobile - Batman Begins - Playable Characters - Batman_18: 3374247228406689757
+      Mobile - Batman Begins - Playable Characters - Batman_19: -4033993399130865987
+      Mobile - Batman Begins - Playable Characters - Batman_2: -573128696064085642
+      Mobile - Batman Begins - Playable Characters - Batman_20: 48324847735584463
+      Mobile - Batman Begins - Playable Characters - Batman_21: 7990779841816796410
+      Mobile - Batman Begins - Playable Characters - Batman_22: -7957837533904649608
+      Mobile - Batman Begins - Playable Characters - Batman_23: -4261597808012277491
+      Mobile - Batman Begins - Playable Characters - Batman_24: 6052326082074764505
+      Mobile - Batman Begins - Playable Characters - Batman_25: 1238278284532141012
+      Mobile - Batman Begins - Playable Characters - Batman_26: -86269083279756844
+      Mobile - Batman Begins - Playable Characters - Batman_27: 4819763539640845894
+      Mobile - Batman Begins - Playable Characters - Batman_28: -4169497203296439039
+      Mobile - Batman Begins - Playable Characters - Batman_29: 3332434683003069342
+      Mobile - Batman Begins - Playable Characters - Batman_3: -8430677814220702396
+      Mobile - Batman Begins - Playable Characters - Batman_30: 4587207193464594249
+      Mobile - Batman Begins - Playable Characters - Batman_31: 8605207346684639538
+      Mobile - Batman Begins - Playable Characters - Batman_32: -3423275309786711235
+      Mobile - Batman Begins - Playable Characters - Batman_33: -3385525109100620725
+      Mobile - Batman Begins - Playable Characters - Batman_34: 691814255199866334
+      Mobile - Batman Begins - Playable Characters - Batman_35: -3871081022670076325
+      Mobile - Batman Begins - Playable Characters - Batman_36: 3157784047346637764
+      Mobile - Batman Begins - Playable Characters - Batman_37: 3326578099335100330
+      Mobile - Batman Begins - Playable Characters - Batman_38: -2229015471721772957
+      Mobile - Batman Begins - Playable Characters - Batman_39: -717605219600888474
+      Mobile - Batman Begins - Playable Characters - Batman_4: 7957326913887582625
+      Mobile - Batman Begins - Playable Characters - Batman_40: 5650803869322151473
+      Mobile - Batman Begins - Playable Characters - Batman_41: -158355364870056632
+      Mobile - Batman Begins - Playable Characters - Batman_42: 1168122837012065656
+      Mobile - Batman Begins - Playable Characters - Batman_43: -3670243556087195477
+      Mobile - Batman Begins - Playable Characters - Batman_44: 5918429147471569341
+      Mobile - Batman Begins - Playable Characters - Batman_45: -6713926510222430949
+      Mobile - Batman Begins - Playable Characters - Batman_46: -3176301307230419457
+      Mobile - Batman Begins - Playable Characters - Batman_47: -1998208149835901838
+      Mobile - Batman Begins - Playable Characters - Batman_48: 1045675178192982645
+      Mobile - Batman Begins - Playable Characters - Batman_49: 6236409762468097758
+      Mobile - Batman Begins - Playable Characters - Batman_5: 2564727097850403567
+      Mobile - Batman Begins - Playable Characters - Batman_50: -1754735785089252242
+      Mobile - Batman Begins - Playable Characters - Batman_51: 555983881900243029
+      Mobile - Batman Begins - Playable Characters - Batman_52: 4556613354148167144
+      Mobile - Batman Begins - Playable Characters - Batman_53: 9182576923336530866
+      Mobile - Batman Begins - Playable Characters - Batman_54: 853643354097421303
+      Mobile - Batman Begins - Playable Characters - Batman_55: -4923554152110254551
+      Mobile - Batman Begins - Playable Characters - Batman_56: -2786684673382543832
+      Mobile - Batman Begins - Playable Characters - Batman_57: -2104328803097389097
+      Mobile - Batman Begins - Playable Characters - Batman_58: 8575758954169399179
+      Mobile - Batman Begins - Playable Characters - Batman_59: 5922891403032690101
+      Mobile - Batman Begins - Playable Characters - Batman_6: -6972553317856467541
+      Mobile - Batman Begins - Playable Characters - Batman_60: 6243558629159413551
+      Mobile - Batman Begins - Playable Characters - Batman_61: 528871110286025419
+      Mobile - Batman Begins - Playable Characters - Batman_62: -309431566496148343
+      Mobile - Batman Begins - Playable Characters - Batman_63: 4916616721091980796
+      Mobile - Batman Begins - Playable Characters - Batman_64: 2067735482400715518
+      Mobile - Batman Begins - Playable Characters - Batman_65: 4505717882106998422
+      Mobile - Batman Begins - Playable Characters - Batman_66: 5036291905462946406
+      Mobile - Batman Begins - Playable Characters - Batman_67: -1574087588903700359
+      Mobile - Batman Begins - Playable Characters - Batman_68: -7896380625013486452
+      Mobile - Batman Begins - Playable Characters - Batman_69: -6655054206895351199
+      Mobile - Batman Begins - Playable Characters - Batman_7: -1867875418135540091
+      Mobile - Batman Begins - Playable Characters - Batman_70: -1076581588197246834
+      Mobile - Batman Begins - Playable Characters - Batman_71: 1620720025923260784
+      Mobile - Batman Begins - Playable Characters - Batman_72: 2069123369016368733
+      Mobile - Batman Begins - Playable Characters - Batman_73: -7960083159374620080
+      Mobile - Batman Begins - Playable Characters - Batman_74: 2049119954642468665
+      Mobile - Batman Begins - Playable Characters - Batman_75: -7198598159891207839
+      Mobile - Batman Begins - Playable Characters - Batman_76: -8268697561707485507
+      Mobile - Batman Begins - Playable Characters - Batman_77: 1405613961358259957
+      Mobile - Batman Begins - Playable Characters - Batman_78: -3502339504580693612
+      Mobile - Batman Begins - Playable Characters - Batman_79: -751736224862054528
+      Mobile - Batman Begins - Playable Characters - Batman_8: -955657652897976326
+      Mobile - Batman Begins - Playable Characters - Batman_80: -1926727794995939057
+      Mobile - Batman Begins - Playable Characters - Batman_81: 5949976107445846748
+      Mobile - Batman Begins - Playable Characters - Batman_82: -7871747473103877099
+      Mobile - Batman Begins - Playable Characters - Batman_83: -8039913960716371706
+      Mobile - Batman Begins - Playable Characters - Batman_84: -3717697558844394841
+      Mobile - Batman Begins - Playable Characters - Batman_85: 684001144953123870
+      Mobile - Batman Begins - Playable Characters - Batman_86: 8018924796119958036
+      Mobile - Batman Begins - Playable Characters - Batman_87: 2657576861080593416
+      Mobile - Batman Begins - Playable Characters - Batman_88: -2350778453605849730
+      Mobile - Batman Begins - Playable Characters - Batman_89: -8370106438945105737
+      Mobile - Batman Begins - Playable Characters - Batman_9: 1083824332043929601
+      Mobile - Batman Begins - Playable Characters - Batman_90: -2091685536186174501
+      Mobile - Batman Begins - Playable Characters - Batman_91: -2800617876503458815
+      Mobile - Batman Begins - Playable Characters - Batman_92: -7071339650117786654
+      Mobile - Batman Begins - Playable Characters - Batman_93: -6077141737691963076
+      Mobile - Batman Begins - Playable Characters - Batman_94: 5443742568929456910
+      Mobile - Batman Begins - Playable Characters - Batman_95: -1343706192191195776
+      Mobile - Batman Begins - Playable Characters - Batman_96: 3431114297123907572
+      Mobile - Batman Begins - Playable Characters - Batman_97: 4756274293789809532
+      Mobile - Batman Begins - Playable Characters - Batman_98: -5490837310635235962
+      Mobile - Batman Begins - Playable Characters - Batman_99: 3367147607490116756
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
